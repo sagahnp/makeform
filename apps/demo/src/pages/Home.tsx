@@ -55,7 +55,7 @@ export default function Home() {
           a single schema definition.
         </p>
         <p>
-          Built by <a href="https://github.com/hnpsaga">Hari Naga Praveen Saga</a>.
+          Built by <a href="https://github.com/sagahnp">Hari Naga Praveen Saga</a>.
         </p>
       </section>
     </div>

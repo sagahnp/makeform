@@ -4,11 +4,11 @@
   "description": "Lightweight schema-driven form library for React with strong TypeScript type inference.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hnpsaga/makeform.git"
+    "url": "git+https://github.com/sagahnp/makeform.git"
   },
   "homepage": "https://makeform-demo.vercel.app/",
   "bugs": {
-    "url": "https://github.com/hnpsaga/makeform/issues"
+    "url": "https://github.com/sagahnp/makeform/issues"
   },
   "license": "MIT",
   "peerDependencies": {
